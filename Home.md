@@ -1,6 +1,6 @@
 # Universidad Técnica Particular de Loja
 
-
+![UTPL](https://www.utpl.edu.ec/sites/default/files/imagenes/escudo.png)
 
 
 ## Integrantes: 
