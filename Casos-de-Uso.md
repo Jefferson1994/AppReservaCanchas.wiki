@@ -2,4 +2,4 @@
 
 ***
 
-![](https://github.com/Jefferson1994/AppReservaCanchas/issues/2#issue-789403125)
+[](https://github.com/Jefferson1994/AppReservaCanchas/issues/2#issue-789403125)
