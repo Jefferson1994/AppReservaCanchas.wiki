@@ -1,7 +1,8 @@
 
 ***
 
-![CasosUso](https://user-images.githubusercontent.com/23673408/105099028-fe107980-5a78-11eb-820c-d2354f1f75dc.JPG)
+![CasoUsoNuevo](https://user-images.githubusercontent.com/23673408/106684392-62146100-6594-11eb-96c0-39ad8824776a.JPG)
+
 
                                     Diagrama de casos de uso 
 ## MINISESPECIFICACIONES
