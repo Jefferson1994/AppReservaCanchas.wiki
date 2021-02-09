@@ -30,6 +30,9 @@
 | Excepciones | No se procederá al registro si la contraseña es menor a 10 caracteres |
 | Prioridad |Alta|
 
+<br />
+<br />
+<br />
 
 | Id Nombre | CU-02 Registrar Empresa |
 |------:|:-----------|
