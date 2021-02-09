@@ -6,7 +6,7 @@ Hemos pensado en la necesidad que tienen algunas empresas de tipo deportivo a ni
    * Aplicar arquitectura limpiar y patrones de diseño en el desarrollo de una aplicación web para la reserva de canchas deportivas sintácticas a nivel de Ecuador.
 
 # Objetivo Específicos
-   * La aplicación debe permitir el  registro de la usuarios que deseen alquila una cancha deportiva.
+   * La aplicación debe permitir el  registro de la usuarios que deseen alquilar una cancha deportiva.
    * La aplicación debe permitir el registro de las empresas que ofrecen este tipo de servicio.
    
 
