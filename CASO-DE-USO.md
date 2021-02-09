@@ -1,7 +1,7 @@
 
 ***
 
-![CasoUsoNuevo](https://user-images.githubusercontent.com/23673408/106684392-62146100-6594-11eb-96c0-39ad8824776a.JPG)
+![12](https://user-images.githubusercontent.com/23678666/107419765-2888ac00-6ae6-11eb-89b1-770d01890fbf.jpeg)
 
 
                                     Diagrama de casos de uso 
