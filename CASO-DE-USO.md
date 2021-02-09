@@ -7,7 +7,7 @@
                                     Diagrama de casos de uso 
 ## MINISESPECIFICACIONES
 
-| Id Nombre | CU-01 Registrar Empresa |
+| Id Nombre | CU-01 Registrar Usuario |
 |------:|:-----------|
 | Creado Por | Jefferson Sarango|
 | Fecha |  |
@@ -33,10 +33,10 @@
 
 | Id Nombre | CU-01 Registrar Empresa |
 |------:|:-----------|
-| Creado Por | Jefferson Sarango|
+| Creado Por | Edison Ruiz|
 | Fecha |  |
 | Actor Principal | Usuario |
-| Descripción |  El caso de uso inicia cuando el usuario se desea registrar en la aplicación con el rol de Cliente se procederá a pedir información como   nombre,apellido,cedula,usuario,pasword,telefono,email para poder hacer el registro |
+| Descripción |  El caso de uso inicia cuando el Usuario se desea registrar en la aplicación con el rol de Empresa se procederá a pedir información como   nombre,apellido,cedula,usuario,pasword,telefono,email para poder hacer el registro |
 | Disparador | Boton RegistrarCliente |
 | Precondiciones | Ninguna |
 | Postcondiciones | El cliente debe estar creado como objeto para que se pueda guardar posteriormente en la base de datos |
