@@ -8,5 +8,5 @@ Hemos pensado en la necesidad que tienen algunas empresas de tipo deportivo a ni
 # Objetivo Específicos
    * La aplicación debe permitir el  registro de la usuarios que deseen alquila una cancha deportiva.
    * La aplicación debe permitir el registro de las empresas que ofrecen este tipo de servicio.
-   * la aplicación debe permitir que el usuario realice reserva de las canchas deportivas. 
+   
 
