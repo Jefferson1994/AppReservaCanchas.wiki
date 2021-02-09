@@ -32,7 +32,6 @@
 
 <br />
 <br />
-<br />
 
 | Id Nombre | CU-02 Registrar Empresa |
 |------:|:-----------|
